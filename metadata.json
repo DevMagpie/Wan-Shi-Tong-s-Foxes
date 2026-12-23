@@ -1,0 +1,6 @@
+{
+  "name": "Wan Shi Tong's Foxes",
+  "description": "Local-first story archiver for exporting online fiction and serials to EPUB 3 using dynamic CSS, XPath, and RegEx parsers with RelayBrowser human-in-the-loop recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

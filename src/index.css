@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: #F6F6F3;
+  --color-surface: #FFFFFF;
+  --color-subtle: #EFEEE9;
+  --color-hairline: #E2E1DB;
+  --color-hairline-strong: #CECCC3;
+  --color-ink: #18181B;
+  --color-ink-muted: #52525B;
+  --color-ink-faint: #71717A;
+  --color-accent: #0F5257;
+  --color-accent-hover: #0B3E42;
+  --color-accent-soft: #E8F1F1;
+  --color-warn: #B45309;
+  --color-warn-soft: #FEF3C7;
+  --color-danger: #B91C1C;
+  --color-danger-soft: #FEE2E2;
+  --color-ok: #15803D;
+  --color-ok-soft: #DCFCE7;
+}
+
+@layer base {
+  html, body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: var(--color-accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-variation-settings: "opsz" 36;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.story-prose {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--color-ink);
+  max-width: 68ch;
+}
+
+.story-prose p {
+  margin-bottom: 1.15em;
+}
+
+.story-prose h1, .story-prose h2, .story-prose h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin-top: 1.6em;
+  margin-bottom: 0.6em;
+  line-height: 1.3;
+}
+
+.story-prose blockquote {
+  margin: 1.25em 0;
+  padding-left: 1.25em;
+  color: var(--color-ink-muted);
+  font-style: italic;
+}
+
+.story-prose hr {
+  border: 0;
+  border-top: 1px solid var(--color-hairline);
+  margin: 2em auto;
+  width: 40%;
+}
+
+.story-prose ul, .story-prose ol {
+  margin: 1em 0 1em 1.5em;
+}
+
+.story-prose li {
+  margin-bottom: 0.4em;
+}
+
+/* Subtle custom scrollbars for code/list panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4D3CC;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B6AD;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
